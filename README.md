@@ -63,7 +63,7 @@ trading_analytics_app/
 
 1️⃣ Clone the repository
 
-git clone <your-repo-url>
+git clone https://github.com/Arpitakulkarniii/trading-analytics-dashboard.git
 cd trading_analytics_app
 
 
